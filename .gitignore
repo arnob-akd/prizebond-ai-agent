@@ -1,0 +1,24 @@
+# Secrets: never commit these
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local data (result PDFs and the draw label)
+data/
+
+# Practice files, not part of this project
+python_basics/
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+
+# One-off helper scripts
+check_env.py
+check_ids.py
+list_models.py
+image_test.py
+test_database.py
